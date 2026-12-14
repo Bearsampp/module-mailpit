@@ -3,12 +3,12 @@
   "owner": "Bearsampp",
   "repo": "module-mailpit",
   "visibility": "public",
-  "generatedAt": "2026-12-13T12:21:43.571Z",
+  "generatedAt": "2026-12-14T13:06:50.165Z",
   "stats": {
     "total": 4935,
-    "day": 1,
+    "day": 0,
     "week": 346,
-    "month": 1889
+    "month": 1743
   },
   "partial": {
     "day": false,
@@ -17,9 +17,9 @@
   },
   "snapshots": {
     "windowDays": 180,
-    "count": 66,
+    "count": 67,
     "firstDate": "2026-10-07",
-    "lastDate": "2026-12-13",
+    "lastDate": "2026-12-14",
     "series": {
       "2026-10-07": 1742,
       "2026-10-08": 1742,
@@ -86,7 +86,8 @@
       "2026-12-10": 4780,
       "2026-12-11": 4780,
       "2026-12-12": 4934,
-      "2026-12-13": 4935
+      "2026-12-13": 4935,
+      "2026-12-14": 4935
     }
   },
   "profile": {
